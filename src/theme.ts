@@ -1,17 +1,17 @@
 export const colors = {
-  background: '#1E5A51',
-  backgroundDark: '#0D2F2B',
-  card: '#3A766B',
-  cardMuted: '#2C655A',
-  border: '#4F8A7E',
+  background: '#8A4316',
+  backgroundDark: '#4C2208',
+  card: '#A95821',
+  cardMuted: '#8F4618',
+  border: '#C47A42',
   text: '#E8F1EE',
-  textMuted: '#B8CDC8',
+  textMuted: '#E0C1AC',
   accent: '#E4558E',
   accentSoft: '#FF7CAB',
   warning: '#D8AE3D',
   danger: '#E35D6A',
   success: '#65C779',
-  overlay: 'rgba(5, 18, 16, 0.78)',
+  overlay: 'rgba(44, 18, 5, 0.78)',
 };
 
 export const spacing = {

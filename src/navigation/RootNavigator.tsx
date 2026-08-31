@@ -131,7 +131,7 @@ const onboardingSlides = [
   {
     id: '1',
     tagline: 'HANDMADE BUSINESS UTILITY',
-    title: 'Craft Time',
+    title: 'Maker Nest',
     image: appImages.onboardingCreate,
     heading: 'Create Something by Hand',
     description:
@@ -140,7 +140,7 @@ const onboardingSlides = [
   {
     id: '2',
     tagline: 'HANDMADE BUSINESS UTILITY',
-    title: 'Craft Time',
+    title: 'Maker Nest',
     image: appImages.onboardingTrack,
     heading: 'Track Every Working Minute',
     description:
@@ -149,7 +149,7 @@ const onboardingSlides = [
   {
     id: '3',
     tagline: 'HANDMADE BUSINESS UTILITY',
-    title: 'Craft Time',
+    title: 'Maker Nest',
     image: appImages.onboardingProfit,
     heading: 'Know Your Real Profit',
     description:
@@ -158,7 +158,7 @@ const onboardingSlides = [
   {
     id: '4',
     tagline: 'HANDMADE BUSINESS UTILITY',
-    title: 'Craft Time',
+    title: 'Maker Nest',
     image: appImages.onboardingWorkshop,
     heading: 'Keep Your Workshop Ready',
     description:
@@ -274,6 +274,8 @@ function OnboardingScreen({navigation}: {navigation: any}) {
             <View style={[styles.onboardingButtonWrap, styles.onboardingButtonWrapTablet]}>
               <AppButton
                 title={index === onboardingSlides.length - 1 ? 'Get Started' : 'Next'}
+                style={styles.onboardingPrimaryButton}
+                textStyle={styles.onboardingPrimaryButtonText}
                 onPress={() => {
                   if (index === onboardingSlides.length - 1) {
                     navigation.replace('Main');
@@ -299,6 +301,8 @@ function OnboardingScreen({navigation}: {navigation: any}) {
             <View style={styles.onboardingPhoneButton}>
               <AppButton
                 title={index === onboardingSlides.length - 1 ? 'Get Started' : 'Next'}
+                style={styles.onboardingPrimaryButton}
+                textStyle={styles.onboardingPrimaryButtonText}
                 onPress={() => {
                   if (index === onboardingSlides.length - 1) {
                     navigation.replace('Main');
@@ -1631,7 +1635,7 @@ const styles = StyleSheet.create({
     width: '100%',
     borderBottomLeftRadius: radius.lg,
     borderBottomRightRadius: radius.lg,
-    backgroundColor: 'rgba(30, 90, 81, 0.72)',
+    backgroundColor: 'rgba(138, 67, 22, 0.72)',
   },
   onboardingTextWrap: {
     gap: spacing.sm,
@@ -1681,7 +1685,7 @@ const styles = StyleSheet.create({
     right: 0,
     bottom: 0,
     height: 150,
-    backgroundColor: 'rgba(30, 90, 81, 0.74)',
+    backgroundColor: 'rgba(138, 67, 22, 0.74)',
   },
   onboardingPhoneTextWrap: {
     marginTop: spacing.lg,
@@ -1689,6 +1693,19 @@ const styles = StyleSheet.create({
   },
   onboardingPhoneButton: {
     marginTop: spacing.xl,
+  },
+  onboardingPrimaryButton: {
+    backgroundColor: '#7A4B2A',
+    borderWidth: 3,
+    borderColor: '#F3C64D',
+    shadowColor: '#F3C64D',
+    shadowOpacity: 0.35,
+    shadowRadius: 10,
+    shadowOffset: {width: 0, height: 0},
+    elevation: 4,
+  },
+  onboardingPrimaryButtonText: {
+    color: '#FFF7EF',
   },
   stack: {
     gap: spacing.md,
@@ -1901,7 +1918,7 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: '#27594F',
+    backgroundColor: '#7A3912',
     justifyContent: 'center',
     paddingHorizontal: spacing.md,
   },
@@ -2081,14 +2098,14 @@ const styles = StyleSheet.create({
   tabInner: {
     minHeight: 76,
     borderRadius: radius.xl,
-    backgroundColor: '#17483F',
+    backgroundColor: '#6B300E',
     borderWidth: 1,
-    borderColor: 'rgba(170, 214, 204, 0.18)',
+    borderColor: 'rgba(255, 214, 186, 0.2)',
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
     paddingHorizontal: 12,
-    shadowColor: '#061816',
+    shadowColor: '#2A1204',
     shadowOpacity: 0.28,
     shadowRadius: 18,
     shadowOffset: {width: 0, height: 10},

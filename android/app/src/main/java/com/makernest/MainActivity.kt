@@ -1,4 +1,4 @@
-package com.craft.time
+package com.makernest
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

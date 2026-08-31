@@ -3,10 +3,13 @@ import {
   Image,
   ImageSourcePropType,
   Pressable,
+  StyleProp,
   StyleSheet,
   Text,
+  TextStyle,
   TextInput,
   View,
+  ViewStyle,
 } from 'react-native';
 import { colors, radius, spacing } from '../theme';
 
@@ -24,11 +27,15 @@ export function AppButton({
   onPress,
   variant = 'primary',
   active = false,
+  style,
+  textStyle,
 }: {
   title: string;
   onPress: () => void;
   variant?: 'primary' | 'secondary' | 'outline';
   active?: boolean;
+  style?: StyleProp<ViewStyle>;
+  textStyle?: StyleProp<TextStyle>;
 }) {
   return (
     <Pressable
@@ -40,6 +47,7 @@ export function AppButton({
         variant === 'outline' && styles.buttonOutline,
         active && styles.buttonActive,
         pressed && styles.buttonPressed,
+        style,
       ]}>
       <Text
         style={[
@@ -47,6 +55,7 @@ export function AppButton({
           variant === 'secondary' && styles.buttonTextMuted,
           variant === 'outline' && styles.buttonOutlineText,
           active && styles.buttonTextActive,
+          textStyle,
         ]}>
         {title}
       </Text>
@@ -225,7 +234,7 @@ const styles = StyleSheet.create({
     borderRadius: 14,
     borderWidth: 1,
     borderColor: colors.border,
-    backgroundColor: '#27594F',
+    backgroundColor: '#7A3912',
     flexDirection: 'row',
     alignItems: 'center',
     paddingHorizontal: spacing.md,
