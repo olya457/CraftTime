@@ -1,4 +1,4 @@
-package com.crafttime
+package com.craft.time
 
 import android.app.Application
 import com.facebook.react.PackageList
